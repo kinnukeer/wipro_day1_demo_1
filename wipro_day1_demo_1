@@ -1,0 +1,23 @@
+Console.WriteLine("Hello World!");
+Console.WriteLine("lets start coding!!");
+
+// check whether a person is eligible for vote or not
+Console.WriteLine("Enter your age: ");
+string ageInput = Console.ReadLine();
+int age;
+bool isvalidage = int.TryParse(ageInput, out age);
+if (isvalidage)
+{
+    if(age >= 18)
+    {
+        Console.WriteLine("you are eligible to vote");
+    }
+    else
+    {
+        Console.WriteLine("you are not eligible to vote");
+    }
+}
+else
+{
+    Console.WriteLine("enter correct value");
+}
